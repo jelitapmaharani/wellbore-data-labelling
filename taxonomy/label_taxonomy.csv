@@ -1,0 +1,44 @@
+label_set,label,definition
+well_category,EXPLORATION_WILDCAT,Exploration well drilled to test a new play or prospect with no proven hydrocarbons nearby
+well_category,EXPLORATION_APPRAISAL,Exploration well drilled to delineate or assess an existing discovery
+well_category,DEVELOPMENT_PRODUCTION,Development well drilled to produce hydrocarbons from a field
+well_category,DEVELOPMENT_INJECTION,Development well drilled to inject water or gas for pressure support or disposal
+well_category,DEVELOPMENT_OBSERVATION,Development well used to monitor reservoir pressure or fluid contacts
+well_category,CCS,Well drilled for carbon capture and storage (CO2 exploration appraisal or injection)
+well_category,SHALLOW_GEOTECHNICAL,Shallow well for soil investigation or shallow gas hazard assessment
+well_category,SCIENTIFIC_STRATIGRAPHIC,Well drilled for research or stratigraphic sampling not for petroleum production
+well_category,PILOT,Pilot hole drilled ahead of a main wellbore
+well_category,UNCLASSIFIED,Purpose missing or unknown in the source data
+hc_outcome,OIL,Oil encountered (oil only)
+hc_outcome,GAS,Gas or gas/condensate encountered
+hc_outcome,OIL_AND_GAS,Both oil and gas encountered
+hc_outcome,SHOWS_ONLY,Only hydrocarbon shows (traces) no producible accumulation
+hc_outcome,DRY,No hydrocarbons encountered
+hc_outcome,WATER,Water (or water with minor gas) encountered
+hc_outcome,CO2,CO2 encountered or injected
+hc_outcome,NOT_APPLICABLE,Outcome does not apply (e.g. soil or geotechnical wells or cuttings injection)
+hc_outcome,UNKNOWN,Content missing in the source data
+lifecycle,ACTIVE,Well is drilling producing injecting or otherwise operational
+lifecycle,SUSPENDED,Operations temporarily stopped well can be re-entered
+lifecycle,CLOSED,Well temporarily closed (shut in) not permanently abandoned
+lifecycle,ABANDONED,Well permanently plugged and abandoned or junked
+lifecycle,RECLASSIFIED,Wellbore re-classified to another well type
+lifecycle,PLANNED_OR_CANCELLED,Predrilled slot or a wellbore that will never be drilled
+lifecycle,UNKNOWN,Status missing in the source data
+document_type,COMPLETION_REPORT,Final or completion report summarising the whole well (geology drilling and results)
+document_type,DRILLING_REPORT,Drilling operations: drilling completion report daily drilling reports mud and casing
+document_type,GEOLOGICAL_REPORT,Geological completion report or geological evaluation of the well
+document_type,WELL_PROGNOSIS,Pre-drill prognosis: expected geology pressure and well design
+document_type,WELL_SUMMARY,Short summary sheet of the well (e.g. NPD WDSS general information well resume)
+document_type,WELL_LOG,Graphic logs: completion log composite log lithology log
+document_type,PETROPHYSICS,Petrophysical evaluation log calibration and interpretation
+document_type,WELL_TEST,Drill stem tests formation tests and pressure surveys during testing
+document_type,PVT_FLUID,PVT and fluid sample analysis (oil gas and water samples)
+document_type,CORE_ANALYSIS,Core description routine and special core analysis
+document_type,BIOSTRATIGRAPHY,Biostratigraphy and palaeontology reports used for age dating
+document_type,GEOCHEMISTRY,Geochemical analysis of source rock and hydrocarbons
+document_type,PRESSURE_DATA,Formation pressure plots pore pressure and fracture gradient data
+document_type,PRESS_RELEASE,Public press release about the wellbore
+document_type,PUBLICATION,Paper or publication by the authorities
+document_type,UNCLASSIFIED,No rule matched: needs a human to label
+document_type,SITE_SURVEY,Site survey and shallow gas hazard studies before drilling

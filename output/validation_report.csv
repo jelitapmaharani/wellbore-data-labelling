@@ -1,0 +1,13 @@
+rule_id,severity,rule,rows_checked,rows_failed,pass_pct,examples
+V01,ERROR,wellbore_name is unique,9894,0,100.0,
+V02,ERROR,wellbore_name follows the quadrant/block pattern (e.g. 15/9-F-12),9894,0,100.0,
+V03,ERROR,entered_date is not in the future,9894,0,100.0,
+V04,ERROR,completed_date is on or after entered_date,9894,0,100.0,
+V05,ERROR,"total depth is between 0 and 12,500 m",9894,0,100.0,
+V06,ERROR,"water depth is between 0 and 3,500 m",9894,0,100.0,
+V07,ERROR,"UTM northing lies on the Norwegian shelf (6,000,000 to 9,000,000 m)",9894,0,100.0,
+V08,ERROR,UTM zone is between 29 and 37,9894,0,100.0,
+V09,ERROR,well_type is one of EXPLORATION / DEVELOPMENT / OTHER,9894,0,100.0,
+V10,ERROR,every wellbore has exactly 3 labels (one per label set),9894,0,100.0,
+V11,WARNING,drilling took at most one year (entered -> completed),9894,209,97.89,"1/6-6, 2/1-A-13, 2/4-15 S"
+V12,WARNING,total depth (MD) is deeper than the water depth,9894,62,99.37,"1/6-U-2, 1/6-U-3, 1/6-U-4"

@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+# downloaded reports: see data/pdfs/SOURCES.md
+data/pdfs/*.pdf
+data/pdfs/*.txt

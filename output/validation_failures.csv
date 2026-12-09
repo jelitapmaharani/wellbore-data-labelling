@@ -1,0 +1,272 @@
+wellbore_name,rule_id,severity,rule
+1/6-6,V11,WARNING,drilling took at most one year (entered -> completed)
+2/1-A-13,V11,WARNING,drilling took at most one year (entered -> completed)
+2/4-15 S,V11,WARNING,drilling took at most one year (entered -> completed)
+2/4-F-1,V11,WARNING,drilling took at most one year (entered -> completed)
+2/4-K-2,V11,WARNING,drilling took at most one year (entered -> completed)
+2/4-K-12,V11,WARNING,drilling took at most one year (entered -> completed)
+2/4-K-15 A,V11,WARNING,drilling took at most one year (entered -> completed)
+2/4-K-16,V11,WARNING,drilling took at most one year (entered -> completed)
+2/4-K-20,V11,WARNING,drilling took at most one year (entered -> completed)
+2/4-K-23,V11,WARNING,drilling took at most one year (entered -> completed)
+2/4-X-34 A,V11,WARNING,drilling took at most one year (entered -> completed)
+2/4-X-35 A,V11,WARNING,drilling took at most one year (entered -> completed)
+2/4-Z-28,V11,WARNING,drilling took at most one year (entered -> completed)
+2/7-A-7,V11,WARNING,drilling took at most one year (entered -> completed)
+2/7-A-15,V11,WARNING,drilling took at most one year (entered -> completed)
+2/7-A-16,V11,WARNING,drilling took at most one year (entered -> completed)
+2/7-A-28,V11,WARNING,drilling took at most one year (entered -> completed)
+2/7-B-1,V11,WARNING,drilling took at most one year (entered -> completed)
+2/7-B-3,V11,WARNING,drilling took at most one year (entered -> completed)
+2/7-B-5,V11,WARNING,drilling took at most one year (entered -> completed)
+2/7-B-12,V11,WARNING,drilling took at most one year (entered -> completed)
+2/7-S-31 A,V11,WARNING,drilling took at most one year (entered -> completed)
+2/7-S-31 B,V11,WARNING,drilling took at most one year (entered -> completed)
+2/7-S-33,V11,WARNING,drilling took at most one year (entered -> completed)
+2/8-A-4,V11,WARNING,drilling took at most one year (entered -> completed)
+2/8-A-27,V11,WARNING,drilling took at most one year (entered -> completed)
+2/8-A-29,V11,WARNING,drilling took at most one year (entered -> completed)
+2/8-G-13,V11,WARNING,drilling took at most one year (entered -> completed)
+2/8-V-1,V11,WARNING,drilling took at most one year (entered -> completed)
+2/11-A-4,V11,WARNING,drilling took at most one year (entered -> completed)
+7/12-A-5 B,V11,WARNING,drilling took at most one year (entered -> completed)
+9/4-U-3,V11,WARNING,drilling took at most one year (entered -> completed)
+15/3-A-1,V11,WARNING,drilling took at most one year (entered -> completed)
+15/3-A-5,V11,WARNING,drilling took at most one year (entered -> completed)
+15/3-A-6,V11,WARNING,drilling took at most one year (entered -> completed)
+15/3-A-7,V11,WARNING,drilling took at most one year (entered -> completed)
+15/3-A-9,V11,WARNING,drilling took at most one year (entered -> completed)
+15/3-A-10,V11,WARNING,drilling took at most one year (entered -> completed)
+15/3-A-13,V11,WARNING,drilling took at most one year (entered -> completed)
+15/3-A-16,V11,WARNING,drilling took at most one year (entered -> completed)
+15/6-B-2,V11,WARNING,drilling took at most one year (entered -> completed)
+15/6-B-5,V11,WARNING,drilling took at most one year (entered -> completed)
+15/6-B-8,V11,WARNING,drilling took at most one year (entered -> completed)
+15/6-B-12,V11,WARNING,drilling took at most one year (entered -> completed)
+15/6-B-13,V11,WARNING,drilling took at most one year (entered -> completed)
+15/6-B-14,V11,WARNING,drilling took at most one year (entered -> completed)
+15/6-B-18,V11,WARNING,drilling took at most one year (entered -> completed)
+16/1-A-2,V11,WARNING,drilling took at most one year (entered -> completed)
+16/1-EA-4 H,V11,WARNING,drilling took at most one year (entered -> completed)
+16/2-D-2,V11,WARNING,drilling took at most one year (entered -> completed)
+16/3-P-1 H,V11,WARNING,drilling took at most one year (entered -> completed)
+16/3-P-2 H,V11,WARNING,drilling took at most one year (entered -> completed)
+25/1-A-9,V11,WARNING,drilling took at most one year (entered -> completed)
+25/1-A-13,V11,WARNING,drilling took at most one year (entered -> completed)
+25/1-A-14,V11,WARNING,drilling took at most one year (entered -> completed)
+25/1-A-15,V11,WARNING,drilling took at most one year (entered -> completed)
+25/1-A-24,V11,WARNING,drilling took at most one year (entered -> completed)
+25/1-B-2 H,V11,WARNING,drilling took at most one year (entered -> completed)
+25/4-D-1 H,V11,WARNING,drilling took at most one year (entered -> completed)
+25/4-E-1 H,V11,WARNING,drilling took at most one year (entered -> completed)
+25/8-B-17,V11,WARNING,drilling took at most one year (entered -> completed)
+25/11-FT-2 H,V11,WARNING,drilling took at most one year (entered -> completed)
+25/11-G-1 AY1,V11,WARNING,drilling took at most one year (entered -> completed)
+25/11-G-31,V11,WARNING,drilling took at most one year (entered -> completed)
+25/11-GT-4 H,V11,WARNING,drilling took at most one year (entered -> completed)
+25/11-HT-3 Y1H,V11,WARNING,drilling took at most one year (entered -> completed)
+25/11-HT-4 H,V11,WARNING,drilling took at most one year (entered -> completed)
+30/4-A-8,V11,WARNING,drilling took at most one year (entered -> completed)
+30/4-A-10,V11,WARNING,drilling took at most one year (entered -> completed)
+30/4-A-13,V11,WARNING,drilling took at most one year (entered -> completed)
+30/4-A-19,V11,WARNING,drilling took at most one year (entered -> completed)
+30/6-C-2 A,V11,WARNING,drilling took at most one year (entered -> completed)
+30/6-C-10 E,V11,WARNING,drilling took at most one year (entered -> completed)
+30/6-C-20 CY1,V11,WARNING,drilling took at most one year (entered -> completed)
+30/6-C-26 B,V11,WARNING,drilling took at most one year (entered -> completed)
+30/6-E-4 B,V11,WARNING,drilling took at most one year (entered -> completed)
+30/6-E-14 A,V11,WARNING,drilling took at most one year (entered -> completed)
+30/6-G-43 Y1H,V11,WARNING,drilling took at most one year (entered -> completed)
+30/6-H-9,V11,WARNING,drilling took at most one year (entered -> completed)
+30/9-B-7,V11,WARNING,drilling took at most one year (entered -> completed)
+30/9-B-19,V11,WARNING,drilling took at most one year (entered -> completed)
+30/9-B-44,V11,WARNING,drilling took at most one year (entered -> completed)
+30/9-B-47,V11,WARNING,drilling took at most one year (entered -> completed)
+30/9-F-9 AY1,V11,WARNING,drilling took at most one year (entered -> completed)
+30/9-O-3 H,V11,WARNING,drilling took at most one year (entered -> completed)
+30/11-V-3 H,V11,WARNING,drilling took at most one year (entered -> completed)
+31/2-M-24 Y1H,V11,WARNING,drilling took at most one year (entered -> completed)
+31/2-O-24 Y1H,V11,WARNING,drilling took at most one year (entered -> completed)
+31/2-W-11 H,V11,WARNING,drilling took at most one year (entered -> completed)
+31/2-W-21 H,V11,WARNING,drilling took at most one year (entered -> completed)
+31/2-W-22 H,V11,WARNING,drilling took at most one year (entered -> completed)
+31/2-W-23 H,V11,WARNING,drilling took at most one year (entered -> completed)
+31/2-W-24 H,V11,WARNING,drilling took at most one year (entered -> completed)
+31/4-A-23 C,V11,WARNING,drilling took at most one year (entered -> completed)
+31/6-A-13,V11,WARNING,drilling took at most one year (entered -> completed)
+31/6-A-18,V11,WARNING,drilling took at most one year (entered -> completed)
+31/6-A-28,V11,WARNING,drilling took at most one year (entered -> completed)
+33/9-A-10,V11,WARNING,drilling took at most one year (entered -> completed)
+33/9-A-10 B,V11,WARNING,drilling took at most one year (entered -> completed)
+33/9-C-16 B,V11,WARNING,drilling took at most one year (entered -> completed)
+33/9-C-26 CY2,V11,WARNING,drilling took at most one year (entered -> completed)
+33/9-C-35 A,V11,WARNING,drilling took at most one year (entered -> completed)
+33/9-E-4 H,V11,WARNING,drilling took at most one year (entered -> completed)
+33/9-G-3 H,V11,WARNING,drilling took at most one year (entered -> completed)
+33/12-N-1 H,V11,WARNING,drilling took at most one year (entered -> completed)
+33/12-N-2 H,V11,WARNING,drilling took at most one year (entered -> completed)
+33/12-N-4 H,V11,WARNING,drilling took at most one year (entered -> completed)
+34/3-A-4 H,V11,WARNING,drilling took at most one year (entered -> completed)
+34/4-C-6 BH,V11,WARNING,drilling took at most one year (entered -> completed)
+34/4-C-7 H,V11,WARNING,drilling took at most one year (entered -> completed)
+34/4-M-3 H,V11,WARNING,drilling took at most one year (entered -> completed)
+34/7-H-2 H,V11,WARNING,drilling took at most one year (entered -> completed)
+34/7-P-27,V11,WARNING,drilling took at most one year (entered -> completed)
+34/7-P-35,V11,WARNING,drilling took at most one year (entered -> completed)
+34/7-P-44,V11,WARNING,drilling took at most one year (entered -> completed)
+34/7-Z-3 H,V11,WARNING,drilling took at most one year (entered -> completed)
+34/8-A-1 BH,V11,WARNING,drilling took at most one year (entered -> completed)
+34/8-A-2 H,V11,WARNING,drilling took at most one year (entered -> completed)
+34/8-A-17 H,V11,WARNING,drilling took at most one year (entered -> completed)
+34/8-A-18 H,V11,WARNING,drilling took at most one year (entered -> completed)
+34/8-A-19 H,V11,WARNING,drilling took at most one year (entered -> completed)
+34/8-A-25 H,V11,WARNING,drilling took at most one year (entered -> completed)
+34/10-A-20 C,V11,WARNING,drilling took at most one year (entered -> completed)
+34/10-A-32 C,V11,WARNING,drilling took at most one year (entered -> completed)
+34/10-B-30 A,V11,WARNING,drilling took at most one year (entered -> completed)
+34/10-C-18 A,V11,WARNING,drilling took at most one year (entered -> completed)
+34/10-C-21 A,V11,WARNING,drilling took at most one year (entered -> completed)
+34/10-C-38,V11,WARNING,drilling took at most one year (entered -> completed)
+34/10-C-43,V11,WARNING,drilling took at most one year (entered -> completed)
+34/10-G-2 H,V11,WARNING,drilling took at most one year (entered -> completed)
+34/10-K-4 H,V11,WARNING,drilling took at most one year (entered -> completed)
+34/10-L-2 H,V11,WARNING,drilling took at most one year (entered -> completed)
+34/10-M-4 BY1H,V11,WARNING,drilling took at most one year (entered -> completed)
+34/10-O-1 H,V11,WARNING,drilling took at most one year (entered -> completed)
+34/10-O-3 H,V11,WARNING,drilling took at most one year (entered -> completed)
+34/10-O-4 H,V11,WARNING,drilling took at most one year (entered -> completed)
+34/11-A-1,V11,WARNING,drilling took at most one year (entered -> completed)
+34/11-A-3,V11,WARNING,drilling took at most one year (entered -> completed)
+34/11-A-6,V11,WARNING,drilling took at most one year (entered -> completed)
+34/11-A-7,V11,WARNING,drilling took at most one year (entered -> completed)
+34/11-A-10,V11,WARNING,drilling took at most one year (entered -> completed)
+34/11-A-10 B,V11,WARNING,drilling took at most one year (entered -> completed)
+34/11-A-13,V11,WARNING,drilling took at most one year (entered -> completed)
+34/11-A-14,V11,WARNING,drilling took at most one year (entered -> completed)
+34/11-A-15,V11,WARNING,drilling took at most one year (entered -> completed)
+35/9-B-2 H,V11,WARNING,drilling took at most one year (entered -> completed)
+35/9-D-3 H,V11,WARNING,drilling took at most one year (entered -> completed)
+35/9-W-1 H,V11,WARNING,drilling took at most one year (entered -> completed)
+35/9-W-2 H,V11,WARNING,drilling took at most one year (entered -> completed)
+36/7-K-1 H,V11,WARNING,drilling took at most one year (entered -> completed)
+36/7-K-2 H,V11,WARNING,drilling took at most one year (entered -> completed)
+36/7-K-3 AH,V11,WARNING,drilling took at most one year (entered -> completed)
+36/7-K-4 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6305/5-B-3 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6305/5-B-7 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6305/5-C-2 AH,V11,WARNING,drilling took at most one year (entered -> completed)
+6305/5-C-7 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6305/5-M-2,V11,WARNING,drilling took at most one year (entered -> completed)
+6305/8-A-2 AH,V11,WARNING,drilling took at most one year (entered -> completed)
+6305/8-A-3 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6305/8-A-5 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6305/8-A-6 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6305/8-A-7 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6406/2-Q-4 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6406/2-R-2 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6406/2-S-1 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6406/2-S-2 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6406/3-A-1 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6406/3-I-1 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6406/3-I-2 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6406/3-I-4 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6406/3-I-5 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6406/12-G-4 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6407/7-A-3 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6407/7-A-20 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6506/11-A-2 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6506/11-G-4 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6506/12-Q-5 Y1H,V11,WARNING,drilling took at most one year (entered -> completed)
+6506/12-R-3 Y1H,V11,WARNING,drilling took at most one year (entered -> completed)
+6507/3-D-2 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6507/3-D-3 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6507/5-A-3 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6507/5-A-4 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6507/5-A-6 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6507/5-B-2 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6507/5-B-3 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6507/5-B-5 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6507/5-B-6 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6507/5-B-8 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6507/5-B-9 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6507/5-B-10 AH,V11,WARNING,drilling took at most one year (entered -> completed)
+6507/5-J-1 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6507/5-J-2 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6507/5-J-3 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6507/7-A-13 A,V11,WARNING,drilling took at most one year (entered -> completed)
+6507/7-A-14,V11,WARNING,drilling took at most one year (entered -> completed)
+6507/7-A-19,V11,WARNING,drilling took at most one year (entered -> completed)
+6507/7-A-25,V11,WARNING,drilling took at most one year (entered -> completed)
+6507/7-A-28,V11,WARNING,drilling took at most one year (entered -> completed)
+6507/7-A-31 A,V11,WARNING,drilling took at most one year (entered -> completed)
+6507/7-A-35,V11,WARNING,drilling took at most one year (entered -> completed)
+6507/7-A-36,V11,WARNING,drilling took at most one year (entered -> completed)
+6507/7-A-45,V11,WARNING,drilling took at most one year (entered -> completed)
+6507/7-A-46,V11,WARNING,drilling took at most one year (entered -> completed)
+6507/7-A-51,V11,WARNING,drilling took at most one year (entered -> completed)
+6507/11-Y-1 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6608/10-C-2 H,V11,WARNING,drilling took at most one year (entered -> completed)
+6608/10-C-3 H,V11,WARNING,drilling took at most one year (entered -> completed)
+7220/7-CA-4 Y1H,V11,WARNING,drilling took at most one year (entered -> completed)
+1/6-U-2,V12,WARNING,total depth (MD) is deeper than the water depth
+1/6-U-3,V12,WARNING,total depth (MD) is deeper than the water depth
+1/6-U-4,V12,WARNING,total depth (MD) is deeper than the water depth
+1/6-U-5,V12,WARNING,total depth (MD) is deeper than the water depth
+1/6-U-6,V12,WARNING,total depth (MD) is deeper than the water depth
+1/6-U-7,V12,WARNING,total depth (MD) is deeper than the water depth
+1/6-U-8,V12,WARNING,total depth (MD) is deeper than the water depth
+1/6-U-9,V12,WARNING,total depth (MD) is deeper than the water depth
+1/6-U-10,V12,WARNING,total depth (MD) is deeper than the water depth
+1/6-U-11,V12,WARNING,total depth (MD) is deeper than the water depth
+1/6-U-12,V12,WARNING,total depth (MD) is deeper than the water depth
+1/6-U-13,V12,WARNING,total depth (MD) is deeper than the water depth
+1/6-U-14,V12,WARNING,total depth (MD) is deeper than the water depth
+1/6-U-15,V12,WARNING,total depth (MD) is deeper than the water depth
+1/6-U-16,V12,WARNING,total depth (MD) is deeper than the water depth
+1/6-U-17,V12,WARNING,total depth (MD) is deeper than the water depth
+1/6-U-18,V12,WARNING,total depth (MD) is deeper than the water depth
+1/6-U-19,V12,WARNING,total depth (MD) is deeper than the water depth
+1/6-U-20,V12,WARNING,total depth (MD) is deeper than the water depth
+1/6-U-21,V12,WARNING,total depth (MD) is deeper than the water depth
+1/6-U-22,V12,WARNING,total depth (MD) is deeper than the water depth
+1/6-U-23,V12,WARNING,total depth (MD) is deeper than the water depth
+1/9-U-29,V12,WARNING,total depth (MD) is deeper than the water depth
+1/9-U-30,V12,WARNING,total depth (MD) is deeper than the water depth
+1/9-U-31,V12,WARNING,total depth (MD) is deeper than the water depth
+1/9-U-32,V12,WARNING,total depth (MD) is deeper than the water depth
+1/9-U-33,V12,WARNING,total depth (MD) is deeper than the water depth
+2/1-U-5,V12,WARNING,total depth (MD) is deeper than the water depth
+2/4-U-59,V12,WARNING,total depth (MD) is deeper than the water depth
+2/4-U-78,V12,WARNING,total depth (MD) is deeper than the water depth
+2/4-U-79,V12,WARNING,total depth (MD) is deeper than the water depth
+2/4-U-80,V12,WARNING,total depth (MD) is deeper than the water depth
+2/4-U-81,V12,WARNING,total depth (MD) is deeper than the water depth
+2/4-U-82,V12,WARNING,total depth (MD) is deeper than the water depth
+2/4-U-83,V12,WARNING,total depth (MD) is deeper than the water depth
+2/4-U-84,V12,WARNING,total depth (MD) is deeper than the water depth
+2/4-U-85,V12,WARNING,total depth (MD) is deeper than the water depth
+2/4-U-86,V12,WARNING,total depth (MD) is deeper than the water depth
+2/4-U-87,V12,WARNING,total depth (MD) is deeper than the water depth
+2/4-U-88,V12,WARNING,total depth (MD) is deeper than the water depth
+2/4-U-89,V12,WARNING,total depth (MD) is deeper than the water depth
+2/4-U-90,V12,WARNING,total depth (MD) is deeper than the water depth
+2/4-U-91,V12,WARNING,total depth (MD) is deeper than the water depth
+2/4-U-92,V12,WARNING,total depth (MD) is deeper than the water depth
+2/4-U-93,V12,WARNING,total depth (MD) is deeper than the water depth
+2/4-U-94,V12,WARNING,total depth (MD) is deeper than the water depth
+2/4-U-95,V12,WARNING,total depth (MD) is deeper than the water depth
+2/4-U-96,V12,WARNING,total depth (MD) is deeper than the water depth
+2/4-U-97,V12,WARNING,total depth (MD) is deeper than the water depth
+2/4-U-98,V12,WARNING,total depth (MD) is deeper than the water depth
+2/4-U-99,V12,WARNING,total depth (MD) is deeper than the water depth
+2/4-U-100,V12,WARNING,total depth (MD) is deeper than the water depth
+2/4-U-101,V12,WARNING,total depth (MD) is deeper than the water depth
+25/5-U-1,V12,WARNING,total depth (MD) is deeper than the water depth
+25/5-U-2,V12,WARNING,total depth (MD) is deeper than the water depth
+25/5-U-3,V12,WARNING,total depth (MD) is deeper than the water depth
+25/5-U-4,V12,WARNING,total depth (MD) is deeper than the water depth
+25/5-U-5,V12,WARNING,total depth (MD) is deeper than the water depth
+25/5-U-6,V12,WARNING,total depth (MD) is deeper than the water depth
+6305/8-U-1,V12,WARNING,total depth (MD) is deeper than the water depth
+7227/11-U-1,V12,WARNING,total depth (MD) is deeper than the water depth
+7230/8-U-1,V12,WARNING,total depth (MD) is deeper than the water depth

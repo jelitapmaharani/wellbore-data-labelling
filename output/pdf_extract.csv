@@ -1,0 +1,7 @@
+file_name,npdid_wellbore,expected_wellbore,pages,chars_extracted,needs_ocr,wellbore_found,label_from_name,label_from_text,text_method,text_score,labels_agree
+1382_01_WDSS_General_Information.pdf,1382,1/2-1,8,0,True,,WELL_SUMMARY,NEEDS_OCR,,0.0,
+1382_2.pdf,1382,1/2-1,37,24373,False,True,GEOCHEMISTRY,GEOCHEMISTRY,cover title,,True
+4247_34_10_43_S_COMPLETION_REPORT.pdf,4247,34/10-43 S,98,29475,False,True,COMPLETION_REPORT,COMPLETION_REPORT,cover title,,True
+4386_6608_10_6_R2_COMPLETION_REPORT.pdf,4386,6608/10-6 R2,56,21092,False,True,COMPLETION_REPORT,COMPLETION_REPORT,cover title,,True
+5192_1_2_2_DRILLING_COMPLETION_REPORT.pdf,5192,1/2-2,35,12911,False,True,DRILLING_REPORT,DRILLING_REPORT,cover title,,True
+5192_1_2_2_GEOLOGICAL_COMPLETION_REPORT.txt,5192,1/2-2,1,108946,False,True,GEOLOGICAL_REPORT,COMPLETION_REPORT,cover title,,False

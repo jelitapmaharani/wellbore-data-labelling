@@ -1,0 +1,64 @@
+wellbore_name,check_id,reason,well_type,purpose,content,status,factpage_url
+25/8-C-20,RV01_DISCOVERY_WITHOUT_HC,Flagged as discovery wellbore but content is 'WATER',DEVELOPMENT,INJECTION,WATER,INJECTING,https://factpages.sodir.no/wellbore/pageview/development/all/4727
+31/4-A-1 B,RV01_DISCOVERY_WITHOUT_HC,Flagged as discovery wellbore but content is 'NOT APPLICABLE',DEVELOPMENT,OBSERVATION,NOT APPLICABLE,PLUGGED,https://factpages.sodir.no/wellbore/pageview/development/all/9311
+31/4-A-12 B,RV01_DISCOVERY_WITHOUT_HC,Flagged as discovery wellbore but content is 'NOT APPLICABLE',DEVELOPMENT,OBSERVATION,NOT APPLICABLE,PLUGGED,https://factpages.sodir.no/wellbore/pageview/development/all/8910
+34/10-A-8,RV01_DISCOVERY_WITHOUT_HC,Flagged as discovery wellbore but content is 'WATER',DEVELOPMENT,INJECTION,WATER,PLUGGED,https://factpages.sodir.no/wellbore/pageview/development/all/1053
+35/11-30 S,RV01_DISCOVERY_WITHOUT_HC,Flagged as discovery wellbore but content is 'WATER/GAS',EXPLORATION,WILDCAT,WATER/GAS,PLUGGED,https://factpages.sodir.no/wellbore/pageview/exploration/all/10162
+16/2-U-18,RV02_TYPE_PURPOSE_MISMATCH,well_type is OTHER but purpose is APPRAISAL (expected EXPLORATION),OTHER,APPRAISAL,DRY,P&A,https://factpages.sodir.no/wellbore/pageview/other/otherall/8052
+16/2-U-19,RV02_TYPE_PURPOSE_MISMATCH,well_type is OTHER but purpose is APPRAISAL (expected EXPLORATION),OTHER,APPRAISAL,OIL,P&A,https://factpages.sodir.no/wellbore/pageview/other/otherall/8063
+16/3-U-1,RV02_TYPE_PURPOSE_MISMATCH,well_type is OTHER but purpose is APPRAISAL (expected EXPLORATION),OTHER,APPRAISAL,OIL,P&A,https://factpages.sodir.no/wellbore/pageview/other/otherall/8071
+16/3-U-1 A,RV02_TYPE_PURPOSE_MISMATCH,well_type is OTHER but purpose is APPRAISAL (expected EXPLORATION),OTHER,APPRAISAL,DRY,P&A,https://factpages.sodir.no/wellbore/pageview/other/otherall/8077
+16/3-U-1 B,RV02_TYPE_PURPOSE_MISMATCH,well_type is OTHER but purpose is APPRAISAL (expected EXPLORATION),OTHER,APPRAISAL,OIL,P&A,https://factpages.sodir.no/wellbore/pageview/other/otherall/8104
+15/9-A-1,RV03_MISSING_PURPOSE,DEVELOPMENT well with no purpose recorded,DEVELOPMENT,,,PREDRILLED,https://factpages.sodir.no/wellbore/pageview/development/all/5864
+15/9-A-17,RV03_MISSING_PURPOSE,DEVELOPMENT well with no purpose recorded,DEVELOPMENT,,,,https://factpages.sodir.no/wellbore/pageview/development/all/5866
+15/9-B-15,RV03_MISSING_PURPOSE,DEVELOPMENT well with no purpose recorded,DEVELOPMENT,,,,https://factpages.sodir.no/wellbore/pageview/development/all/5874
+15/9-B-18,RV03_MISSING_PURPOSE,DEVELOPMENT well with no purpose recorded,DEVELOPMENT,,,,https://factpages.sodir.no/wellbore/pageview/development/all/5875
+15/9-B-19,RV03_MISSING_PURPOSE,DEVELOPMENT well with no purpose recorded,DEVELOPMENT,,,,https://factpages.sodir.no/wellbore/pageview/development/all/5876
+2/8-C-1,RV03_MISSING_PURPOSE,DEVELOPMENT well with no purpose recorded,DEVELOPMENT,,,ONLINE/OPERATIONAL,https://factpages.sodir.no/wellbore/pageview/development/all/10319
+2/8-C-16,RV03_MISSING_PURPOSE,DEVELOPMENT well with no purpose recorded,DEVELOPMENT,,,ONLINE/OPERATIONAL,https://factpages.sodir.no/wellbore/pageview/development/all/10324
+2/8-C-17,RV03_MISSING_PURPOSE,DEVELOPMENT well with no purpose recorded,DEVELOPMENT,,,ONLINE/OPERATIONAL,https://factpages.sodir.no/wellbore/pageview/development/all/10325
+2/8-C-22,RV03_MISSING_PURPOSE,DEVELOPMENT well with no purpose recorded,DEVELOPMENT,,,ONLINE/OPERATIONAL,https://factpages.sodir.no/wellbore/pageview/development/all/10326
+2/8-C-24,RV03_MISSING_PURPOSE,DEVELOPMENT well with no purpose recorded,DEVELOPMENT,,,ONLINE/OPERATIONAL,https://factpages.sodir.no/wellbore/pageview/development/all/10327
+2/8-C-5,RV03_MISSING_PURPOSE,DEVELOPMENT well with no purpose recorded,DEVELOPMENT,,,ONLINE/OPERATIONAL,https://factpages.sodir.no/wellbore/pageview/development/all/10320
+2/8-C-6,RV03_MISSING_PURPOSE,DEVELOPMENT well with no purpose recorded,DEVELOPMENT,,,ONLINE/OPERATIONAL,https://factpages.sodir.no/wellbore/pageview/development/all/10321
+2/8-C-7,RV03_MISSING_PURPOSE,DEVELOPMENT well with no purpose recorded,DEVELOPMENT,,,ONLINE/OPERATIONAL,https://factpages.sodir.no/wellbore/pageview/development/all/10322
+2/8-C-8,RV03_MISSING_PURPOSE,DEVELOPMENT well with no purpose recorded,DEVELOPMENT,,,ONLINE/OPERATIONAL,https://factpages.sodir.no/wellbore/pageview/development/all/10323
+25/11-G-33,RV03_MISSING_PURPOSE,DEVELOPMENT well with no purpose recorded,DEVELOPMENT,,,PREDRILLED,https://factpages.sodir.no/wellbore/pageview/development/all/6335
+25/8-B-24,RV03_MISSING_PURPOSE,DEVELOPMENT well with no purpose recorded,DEVELOPMENT,,,WILL NEVER BE DRILLED,https://factpages.sodir.no/wellbore/pageview/development/all/4723
+25/8-B-24 A,RV03_MISSING_PURPOSE,DEVELOPMENT well with no purpose recorded,DEVELOPMENT,,,WILL NEVER BE DRILLED,https://factpages.sodir.no/wellbore/pageview/development/all/4724
+30/9-B-7 B,RV03_MISSING_PURPOSE,DEVELOPMENT well with no purpose recorded,DEVELOPMENT,,,,https://factpages.sodir.no/wellbore/pageview/development/all/4048
+30/9-F-3,RV03_MISSING_PURPOSE,DEVELOPMENT well with no purpose recorded,DEVELOPMENT,,,PREDRILLED,https://factpages.sodir.no/wellbore/pageview/development/all/10053
+30/9-F-4,RV03_MISSING_PURPOSE,DEVELOPMENT well with no purpose recorded,DEVELOPMENT,,,PREDRILLED,https://factpages.sodir.no/wellbore/pageview/development/all/10054
+31/5-I-13 Y4H,RV03_MISSING_PURPOSE,DEVELOPMENT well with no purpose recorded,DEVELOPMENT,,,WILL NEVER BE DRILLED,https://factpages.sodir.no/wellbore/pageview/development/all/4777
+33/9-A-11 AY3,RV03_MISSING_PURPOSE,DEVELOPMENT well with no purpose recorded,DEVELOPMENT,,,WILL NEVER BE DRILLED,https://factpages.sodir.no/wellbore/pageview/development/all/3632
+34/8-A-7 AH,RV03_MISSING_PURPOSE,DEVELOPMENT well with no purpose recorded,DEVELOPMENT,,,WILL NEVER BE DRILLED,https://factpages.sodir.no/wellbore/pageview/development/all/3201
+35/11-27 A,RV03_MISSING_PURPOSE,EXPLORATION well with no purpose recorded,EXPLORATION,,,WILL NEVER BE DRILLED,https://factpages.sodir.no/wellbore/pageview/exploration/all/9924
+6608/10-E-4 BH,RV03_MISSING_PURPOSE,DEVELOPMENT well with no purpose recorded,DEVELOPMENT,,,WILL NEVER BE DRILLED,https://factpages.sodir.no/wellbore/pageview/development/all/5071
+7/12-A-6 A,RV03_MISSING_PURPOSE,DEVELOPMENT well with no purpose recorded,DEVELOPMENT,,,,https://factpages.sodir.no/wellbore/pageview/development/all/2964
+32/4-4,RV04_EXPLORATION_NO_RESULT,Completed exploration well with no content (result) recorded,EXPLORATION,APPRAISAL-CCS,,P&A,https://factpages.sodir.no/wellbore/pageview/exploration/all/10166
+32/7-1,RV04_EXPLORATION_NO_RESULT,Completed exploration well with no content (result) recorded,EXPLORATION,APPRAISAL-CCS,,P&A,https://factpages.sodir.no/wellbore/pageview/exploration/all/10165
+6405/7-2 S,RV04_EXPLORATION_NO_RESULT,Completed exploration well with no content (result) recorded,EXPLORATION,WILDCAT,,JUNKED,https://factpages.sodir.no/wellbore/pageview/exploration/all/9831
+6405/7-3 S,RV04_EXPLORATION_NO_RESULT,Completed exploration well with no content (result) recorded,EXPLORATION,WILDCAT,,JUNKED,https://factpages.sodir.no/wellbore/pageview/exploration/all/9884
+6406/6-6 A,RV04_EXPLORATION_NO_RESULT,Completed exploration well with no content (result) recorded,EXPLORATION,APPRAISAL,,P&A,https://factpages.sodir.no/wellbore/pageview/exploration/all/8623
+9/6-1,RV04_EXPLORATION_NO_RESULT,Completed exploration well with no content (result) recorded,EXPLORATION,WILDCAT-CCS,,P&A,https://factpages.sodir.no/wellbore/pageview/exploration/all/10259
+30/3-U-3,RV05_NO_LOCATION,No usable coordinates,OTHER,SOIL DRILLING,,P&A,https://factpages.sodir.no/wellbore/pageview/other/otherall/1086
+30/3-U-4,RV05_NO_LOCATION,No usable coordinates,OTHER,,,,https://factpages.sodir.no/wellbore/pageview/other/otherall/1087
+30/3-U-5,RV05_NO_LOCATION,No usable coordinates,OTHER,,,,https://factpages.sodir.no/wellbore/pageview/other/otherall/1088
+30/3-U-6,RV05_NO_LOCATION,No usable coordinates,OTHER,SOIL DRILLING,,P&A,https://factpages.sodir.no/wellbore/pageview/other/otherall/1089
+30/3-U-7,RV05_NO_LOCATION,No usable coordinates,OTHER,,,,https://factpages.sodir.no/wellbore/pageview/other/otherall/1090
+30/3-U-8,RV05_NO_LOCATION,No usable coordinates,OTHER,SOIL DRILLING,,P&A,https://factpages.sodir.no/wellbore/pageview/other/otherall/1092
+31/6-U-10,RV05_NO_LOCATION,No usable coordinates,OTHER,,,,https://factpages.sodir.no/wellbore/pageview/other/otherall/1211
+31/6-U-11,RV05_NO_LOCATION,No usable coordinates,OTHER,,,,https://factpages.sodir.no/wellbore/pageview/other/otherall/1212
+31/6-U-12,RV05_NO_LOCATION,No usable coordinates,OTHER,,,,https://factpages.sodir.no/wellbore/pageview/other/otherall/1213
+31/6-U-13,RV05_NO_LOCATION,No usable coordinates,OTHER,,,,https://factpages.sodir.no/wellbore/pageview/other/otherall/1214
+31/6-U-22,RV05_NO_LOCATION,No usable coordinates,OTHER,,,,https://factpages.sodir.no/wellbore/pageview/other/otherall/1437
+6407/9-U-4,RV05_NO_LOCATION,No usable coordinates,OTHER,,,,https://factpages.sodir.no/wellbore/pageview/other/otherall/139
+6407/9-U-7,RV05_NO_LOCATION,No usable coordinates,OTHER,,,,https://factpages.sodir.no/wellbore/pageview/other/otherall/1083
+6602/3-U-1,RV05_NO_LOCATION,No usable coordinates,OTHER,,,,https://factpages.sodir.no/wellbore/pageview/other/otherall/1119
+6701/1-U-1,RV05_NO_LOCATION,No usable coordinates,OTHER,,,,https://factpages.sodir.no/wellbore/pageview/other/otherall/1117
+6702/9-U-1,RV05_NO_LOCATION,No usable coordinates,OTHER,,,,https://factpages.sodir.no/wellbore/pageview/other/otherall/1115
+6702/9-U-2,RV05_NO_LOCATION,No usable coordinates,OTHER,,,,https://factpages.sodir.no/wellbore/pageview/other/otherall/1116
+6702/9-U-3,RV05_NO_LOCATION,No usable coordinates,OTHER,,,,https://factpages.sodir.no/wellbore/pageview/other/otherall/1118
+9/2-U-1,RV05_NO_LOCATION,No usable coordinates,OTHER,UNKNOWN,,,https://factpages.sodir.no/wellbore/pageview/other/otherall/2159
+9/2-U-2,RV05_NO_LOCATION,No usable coordinates,OTHER,UNKNOWN,,,https://factpages.sodir.no/wellbore/pageview/other/otherall/2160
+9/2-U-3,RV05_NO_LOCATION,No usable coordinates,OTHER,UNKNOWN,,,https://factpages.sodir.no/wellbore/pageview/other/otherall/2161
